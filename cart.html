@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Nuska — Cart</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css"/>
+  
+</head>
+<body>
+<header class="topbar">
+  <div class="container nav">
+    <a href="index.html"><img src="assets/nuska-logo.png" alt="Nuska logo" class="logo"/></a>
+    <nav class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="products.html">Our Blends</a>
+      <a href="starter-kit.html">Starter Kit</a>
+      <a href="subscription.html">Wellness Plans</a>
+      <a href="routine.html">Routine</a>
+      <a href="cart.html">Cart</a>
+    </nav>
+    <a href="subscription.html" class="pill-btn">Subscribe & Save</a>
+  </div>
+</header>
+<main>
+<section class="section">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow">Cart</span>
+      <h2>Your selected monthly ritual</h2>
+      <p>Review your chosen SKU, frequency, servings, and grams before you proceed to checkout.</p>
+    </div>
+    <div class="two-col">
+      <div class="cart-table">
+        <div class="cart-item card">
+          <img src="assets/digest.png" alt="Selected product">
+          <div>
+            <h3 style="margin:0 0 8px" data-cart-name>Ananas Pachan</h3>
+            <div class="role" data-cart-freq>6 Days / Week</div>
+            <p class="lead" style="font-size:16px;margin:8px 0 0"><span data-cart-servings>24 servings</span> • <span data-cart-grams>288g</span> • 12g per serving</p>
+            <div class="qty" style="margin-top:12px"><button>-</button><span>1</span><button>+</button></div>
+          </div>
+          <div class="price" data-cart-price>$29.00</div>
+        </div>
+      </div>
+      <aside class="card panel">
+        <h3>Order Summary</h3>
+        <div class="summary-list">
+          <div class="summary-item"><div>Subtotal</div><div data-cart-price>$29.00</div></div>
+          <div class="summary-item"><div>Shipping</div><div>Free</div></div>
+          <div class="summary-item"><div>Taxes</div><div>Calculated at checkout</div></div>
+        </div>
+        <div class="actions" style="margin-top:18px">
+          <a href="checkout.html" class="btn primary" data-checkout>Proceed to Checkout</a>
+        </div>
+      </aside>
+    </div>
+  </div>
+</section>
+<div class="footer container">Cart • free delivery • cancel anytime</div>
+</main>
+<script src="script.js"></script>
+</body>
+</html>

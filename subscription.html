@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Nuska — Subscription</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css"/>
+  
+</head>
+<body>
+<header class="topbar">
+  <div class="container nav">
+    <a href="index.html"><img src="assets/nuska-logo.png" alt="Nuska logo" class="logo"/></a>
+    <nav class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="products.html">Our Blends</a>
+      <a href="starter-kit.html">Starter Kit</a>
+      <a href="subscription.html">Wellness Plans</a>
+      <a href="routine.html">Routine</a>
+      <a href="cart.html">Cart</a>
+    </nav>
+    <a href="subscription.html" class="pill-btn">Subscribe & Save</a>
+  </div>
+</header>
+<main>
+<section class="section">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow">Subscription Builder</span>
+      <h2>One drink. One frequency. One monthly plan.</h2>
+      <p>Pick a single SKU for your monthly ritual, then choose whether you want to drink it 6 days a week or 3 days a week. We size the pouch accordingly.</p>
+    </div>
+
+    <div class="builder-grid">
+      <div>
+        <div class="card panel">
+          <h3>1. Choose your blend</h3>
+          <div class="selector-grid">
+            <div class="select-box active" data-pick-sku="digest">Ananas Pachan<br><small>Digest</small></div>
+            <div class="select-box" data-pick-sku="nourish">Laal Ujaala<br><small>Nourish</small></div>
+            <div class="select-box" data-pick-sku="immunity">Citrus Raksha<br><small>Immunity</small></div>
+            <div class="select-box" data-pick-sku="hydrate">Nari Cool<br><small>Hydrate</small></div>
+            <div class="select-box" data-pick-sku="vital">Ruby Udaan<br><small>Vital</small></div>
+            <div class="select-box" data-pick-sku="cleanse">Hari Saaf<br><small>Cleanse</small></div>
+          </div>
+        </div>
+
+        <div class="card panel">
+          <h3>2. Choose frequency</h3>
+          <div class="freq-grid">
+            <div class="freq active" data-pick-freq="6">6 Days / Week<br><small>24 servings • <span data-current-grams>288g</span></small></div>
+            <div class="freq" data-pick-freq="3">3 Days / Week<br><small>12 servings • 144g</small></div>
+          </div>
+          <div class="actions" style="margin-top:16px">
+            <a href="cart.html" class="btn primary" data-checkout>Continue to Cart</a>
+          </div>
+        </div>
+      </div>
+
+      <aside class="card panel">
+        <h3>Your plan summary</h3>
+        <div class="summary-list">
+          <div class="summary-item"><div><strong>Selected SKU</strong><br><span data-sku-name>Ananas Pachan</span></div><div data-current-grams>288g</div></div>
+          <div class="summary-item"><div><strong>Frequency</strong><br><span data-current-servings>24 servings</span></div><div data-current-price>$29.00</div></div>
+          <div class="summary-item"><div><strong>One-time monthly price</strong></div><div data-sku-price-one>$34.00</div></div>
+          <div class="summary-item"><div><strong>6 days/week subscription</strong></div><div data-sku-price-sub6>$29.00</div></div>
+          <div class="summary-item"><div><strong>3 days/week subscription</strong></div><div data-sku-price-sub3>$19.00</div></div>
+        </div>
+        <p class="lead" style="font-size:16px;margin-top:18px">Starter Kit remains available if you want to sample all six SKUs before committing to one monthly ritual.</p>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<div class="footer container">Subscription builder • one drink per month</div>
+</main>
+<script src="script.js"></script>
+</body>
+</html>
